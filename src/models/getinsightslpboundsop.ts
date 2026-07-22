@@ -20,7 +20,7 @@ export const GetInsightsLpBoundsRequest$zodSchema: z.ZodType<
   GetInsightsLpBoundsRequest
 > = z.object({
   asset: z.string().describe(
-    "Symbol of the asset: BTC, ETH, XAU, SOL, JITOSOL, SPY, NVDA, GOOGL, TSLA, AAPL",
+    "Symbol of the asset: BTC, ETH, XAU, SOL, JITOSOL, SP500, NVDA, GOOGL, TSLA, AAPL",
   ).optional(),
   days: z.int().describe(
     "Number of days to aggregate for the meta-leaderboard (default is 14). See 'Leaderboard - Latest Meta-Leaderboard'.",

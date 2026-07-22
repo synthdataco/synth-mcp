@@ -29,7 +29,7 @@ import { Result } from "../types/fp.js";
  * Insight - Liquidity provider probabilities
  *
  * @remarks
- * Get the probability of an asset's price being above or below specific price targets over the next 24 hours. Returns probabilities for 11 upside and 11 downside price levels relative to the current price. Useful for options strike selection, Polymarket up/down contracts, and directional risk assessment. Supported assets: BTC, ETH, XAU, SOL, SPY, NVDA, GOOGL, TSLA, AAPL.
+ * Get the probability of an asset's price being above or below specific price targets over the next 24 hours. Returns probabilities for 11 upside and 11 downside price levels relative to the current price. Useful for options strike selection, Polymarket up/down contracts, and directional risk assessment. Supported assets: BTC, ETH, XAU, SOL, SP500, NVDA, GOOGL, TSLA, AAPL.
  */
 export function getInsightsLpProbabilities(
   client$: SynthCore,
